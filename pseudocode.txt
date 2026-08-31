@@ -1,0 +1,16 @@
+For numverter we take a similar approach to assignment 1 with a while loop and a running bool. 
+
+First: ask for user to input a number that is positive. 
+	then check the input for validity
+	if its valid then make it binary
+	makeBinary(input)
+		{
+			first we declare an emty string
+			then compare the value of the input
+			if the input is valid 
+				then concatinate the modified input to the output string. 
+			repeat until number == 0;
+			for the length of the output 
+				print the binary position(pos *=2) (where pos = 1)
+			finally output the finalized string underneath the binary position indicators. 
+		}

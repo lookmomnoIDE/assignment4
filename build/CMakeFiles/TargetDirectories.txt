@@ -1,0 +1,3 @@
+C:/projects/assignment4/build/CMakeFiles/assignment4.dir
+C:/projects/assignment4/build/CMakeFiles/edit_cache.dir
+C:/projects/assignment4/build/CMakeFiles/rebuild_cache.dir
